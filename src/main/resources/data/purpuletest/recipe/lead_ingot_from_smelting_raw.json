@@ -1,0 +1,14 @@
+
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 0.7,
+  "group": "lead_ingot",
+  "ingredient": {
+    "item": "purpuletest:lead_ore"
+  },
+  "result": {
+    "id": "purpuletest:lead_ingot"
+  }
+}

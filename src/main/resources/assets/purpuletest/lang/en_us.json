@@ -1,0 +1,24 @@
+{
+  "item.purpuletest.osmium": "Osmium",
+  "item.purpuletest.osmium_dust": "Osmium Dust",
+  "item.purpuletest.raw_lead": "Raw Lead",
+  "item.purpuletest.lead_nugget": "Lead Nugget",
+  "item.purpuletest.lead_ingot": "Lead Ingot",
+  "item.purpuletest.geiger_counter": "Geiger Counter",
+  "item.purpuletest.mirror": "Osmium Mirror",
+  "item.purpuletest.trowel": "Osmium Trowel",
+  "item.purpuletest.staff": "Staff of Lightning",
+
+  "block.purpuletest.osmium_block": "Block of Osmium",
+  "block.purpuletest.stone_osmium_ore": "Osmium Ore",
+  "block.purpuletest.deepslate_osmium_ore": "Deepslate Osmium Ore",
+  "block.purpuletest.lead_ore": "Lead Ore",
+  "block.purpuletest.raw_lead_block": "Block of Raw Lead",
+  "block.purpuletest.lead_block": "Block of Lead",
+  "block.purpuletest.osmium_dust_block": "Block of Osmium Dust",
+  "block.purpuletest.fir_leaves": "Fir Leaves",
+  "block.purpuletest.fir_planks": "Fir Planks",
+  "block.purpuletest.fir_log": "Fir Log",
+
+  "creativetab.purpuletest.timecraft_utils": "Timecraft Utils Mod"
+}

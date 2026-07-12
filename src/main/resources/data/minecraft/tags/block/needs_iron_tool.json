@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "purpuletest:lead_block",
+    "purpuletest:raw_lead_block",
+    "purpuletest:lead_ore"
+  ]
+}

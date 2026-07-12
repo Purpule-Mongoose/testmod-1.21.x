@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "purpuletest:osmium_dust_block"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "purpuletest:osmium_dust"
+  }
+}

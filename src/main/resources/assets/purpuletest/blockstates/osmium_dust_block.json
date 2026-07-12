@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model" : "purpuletest:block/osmium_dust_block"
+    }
+  }
+}

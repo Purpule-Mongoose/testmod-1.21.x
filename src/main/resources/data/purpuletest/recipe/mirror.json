@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": { "item": "minecraft:gold_ingot"
+},
+    "I": { "item": "minecraft:glow_ink_sack"
+    },
+    "O": { "item": "purpuletest:osmium"
+    }
+  },
+  "pattern": [
+    "GOG",
+    "GIG",
+    " G "
+  ],
+  "result": {
+    "count": 1,
+    "id": "purpuletest:mirror"
+  }
+}

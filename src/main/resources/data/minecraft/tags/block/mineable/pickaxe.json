@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "purpuletest:osmium_block",
+    "purpuletest:stone_osmium_ore",
+    "purpuletest:deepslate_osmium_ore",
+    "purpuletest:lead_block",
+    "purpuletest:raw_lead_block",
+    "purpuletest:lead_ore"
+  ]
+}

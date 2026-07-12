@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "E": { "item": "minecraft:emerald"
+},
+    "R": { "item": "minecraft:redstone"
+    },
+    "A": { "item": "minecraft:lapis_lazuli"
+    },
+    "L": {
+      "item": "purpuletest:lead_ingot"
+    }
+  },
+  "pattern": [
+    "L L",
+    "RAE",
+    " L "
+  ],
+  "result": {
+    "count": 1,
+    "id": "purpuletest:geiger_counter"
+  }
+}
