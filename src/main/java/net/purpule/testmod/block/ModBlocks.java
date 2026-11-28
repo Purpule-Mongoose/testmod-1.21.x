@@ -1,16 +1,13 @@
 package net.purpule.testmod.block;
 
 import net.minecraft.util.valueproviders.UniformInt;
-import net.minecraft.world.level.block.DropExperienceBlock;
-import net.minecraft.world.level.block.RotatedPillarBlock;
+import net.minecraft.world.level.block.*;
 import net.minecraft.world.level.block.state.properties.NoteBlockInstrument;
 import net.minecraft.world.level.material.MapColor;
 import net.purpule.testmod.TestMod;
 import net.purpule.testmod.item.ModItems;
-import net.minecraft.world.level.block.Block;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
-import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredBlock;
@@ -54,8 +51,9 @@ public class ModBlocks {
                     .strength(4f).requiresCorrectToolForDrops().sound(SoundType.SAND)));
 
     public static final DeferredBlock<Block> FIR_LEAVES = registerBlock("fir_leaves",
-            () -> new Block(BlockBehaviour.Properties.of()
-                    .strength(1f).requiresCorrectToolForDrops().sound(SoundType.AZALEA_LEAVES)));
+            () -> new LeavesBlock(BlockBehaviour.Properties.of()
+                    .strength(1f).requiresCorrectToolForDrops().noOcclusion()
+                    .sound(SoundType.AZALEA_LEAVES)));
 
     public static final DeferredBlock<Block> FIR_PLANKS = registerBlock("fir_planks",
             () -> new Block(BlockBehaviour.Properties.of()
@@ -69,12 +67,13 @@ public class ModBlocks {
             () -> new Block(BlockBehaviour.Properties.of()
                     .strength(2f).requiresCorrectToolForDrops().sound(SoundType.WOOD)));
 
-
     public static final DeferredBlock<Block> FIR_LOG = registerBlock("fir_log",
             () -> new RotatedPillarBlock(BlockBehaviour.Properties.of()
                     .strength(2f).requiresCorrectToolForDrops().sound(SoundType.WOOD)));
 
-
+    public static final DeferredBlock<Block> STRIPPED_FIR_LOG = registerBlock("stripped_fir_log",
+            () -> new RotatedPillarBlock(BlockBehaviour.Properties.of()
+                    .strength(2f).requiresCorrectToolForDrops().sound(SoundType.WOOD)));
 
 
     private static <T extends Block> DeferredBlock<T> registerBlock(String name, Supplier<T> block) {

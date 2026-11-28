@@ -19,6 +19,8 @@
   "block.purpuletest.fir_leaves": "Fir Leaves",
   "block.purpuletest.fir_planks": "Fir Planks",
   "block.purpuletest.fir_log": "Fir Log",
+  "block.purpuletest.stripped_fir_wood": "Stripped Fir Wood",
+  "block.purpuletest.stripped_fir_log": "Stripped Fir Log",
 
   "creativetab.purpuletest.timecraft_utils": "Timecraft Utils Mod"
 }
