@@ -2,6 +2,7 @@ package net.purpule.testmod.block;
 
 import net.minecraft.util.valueproviders.UniformInt;
 import net.minecraft.world.level.block.*;
+import net.minecraft.world.level.block.grower.TreeGrower;
 import net.minecraft.world.level.block.state.properties.NoteBlockInstrument;
 import net.minecraft.world.level.material.MapColor;
 import net.purpule.testmod.TestMod;
@@ -74,6 +75,14 @@ public class ModBlocks {
     public static final DeferredBlock<Block> STRIPPED_FIR_LOG = registerBlock("stripped_fir_log",
             () -> new RotatedPillarBlock(BlockBehaviour.Properties.of()
                     .strength(2f).requiresCorrectToolForDrops().sound(SoundType.WOOD)));
+
+    public static final DeferredBlock<Block> FIR_SAPLING = registerBlock("fir_sapling",
+            () -> new SaplingBlock(
+                    TreeGrower.SPRUCE,
+                    BlockBehaviour.Properties.of()
+                            .noCollission()
+                            .randomTicks()
+                            .sound(SoundType.CHERRY_SAPLING)));
 
 
     private static <T extends Block> DeferredBlock<T> registerBlock(String name, Supplier<T> block) {

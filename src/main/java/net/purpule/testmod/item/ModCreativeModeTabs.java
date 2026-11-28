@@ -42,6 +42,7 @@ public class ModCreativeModeTabs {
                         output.accept(ModBlocks.FIR_WOOD);
                         output.accept(ModBlocks.STRIPPED_FIR_WOOD);
                         output.accept(ModBlocks.STRIPPED_FIR_LOG);
+                        output.accept(ModBlocks.FIR_SAPLING);
 
 
 
