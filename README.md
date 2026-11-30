@@ -1,25 +1,15 @@
 
-Installation information
+About the mod/project
 =======
 
-This template repository can be directly cloned to get you started with a new
-mod. Simply create a new repository cloned from this one, by following the
-instructions provided by [GitHub](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template).
+This mod _attempts_ to add the entire periodic table, and take some creative liberties with it. It is also an iron's spells and spellbooks addon, where each family will be a spell school, but that not implemented. It is also going to contain a few other features, such as trees, some items, and possibly biomes and structures.
 
-Once you have your clone, simply open the repository in the IDE of your choice. The usual recommendation for an IDE is either IntelliJ IDEA or Eclipse.
-
-If at any point you are missing libraries in your IDE, or you've run into problems you can
-run `gradlew --refresh-dependencies` to refresh the local cache. `gradlew clean` to reset everything 
-{this does not affect your code} and then start the process again.
-
-Mapping Names:
+WORK IN PROGRESS
 ============
-By default, the MDK is configured to use the official mapping names from Mojang for methods and fields 
-in the Minecraft codebase. These names are covered by a specific license. All modders should be aware of this
-license. For the latest license text, refer to the mapping file itself, or the reference copy here:
-https://github.com/NeoForged/NeoForm/blob/main/Mojang.md
+This mod is NOT done, and nothing is final.
 
-Additional Resources: 
+Contributing
 ==========
-Community Documentation: https://docs.neoforged.net/  
-NeoForged Discord: https://discord.neoforged.net/
+If you would like to help with the textures, request edit access, and I will email you more information.
+https://drive.google.com/drive/u/0/folders/1-OL0hJ9oSuSbF055gcCKSlyv-U0LhGo_
+https://docs.google.com/spreadsheets/d/1NzOct7t4JcmHr_Lj4FpTkzRjHnGLeT6txIiR_wtKCdg/edit?gid=0#gid=0
